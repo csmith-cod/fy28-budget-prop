@@ -2,8 +2,6 @@
 
 A web form for program managers to build their FY28 budget requests for Command Staff review.
 
-**Open the form:** https://dentonfire-tools.github.io/fy28-budget/
-
 ## How to use
 1. Open the link in **Edge or Chrome**.
 2. Fill out each section.
